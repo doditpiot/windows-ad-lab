@@ -1,0 +1,16 @@
+*.iso
+*.vdi
+*.vmdk
+*.ova
+*.ovf
+*.log
+*.xml
+*.pfx
+*.cer
+*.key
+*.csv
+secrets*
+credentials*
+rapport-gpo.html
+.DS_Store
+Thumbs.db
